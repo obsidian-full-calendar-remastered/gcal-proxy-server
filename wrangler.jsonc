@@ -8,6 +8,12 @@
   ],
   "workers_dev": true,
   "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "oauth.full-calendar-remastered.in",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true
   }

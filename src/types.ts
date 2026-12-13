@@ -6,4 +6,8 @@ export interface Env {
   UMAMI_WEBSITE_ID?: string;
   UMAMI_USER_SALT?: string;
   UMAMI_DEBUG?: string;
+  MIN_PLUGIN_VERSION?: string;
+  REQUIRE_PLUGIN_VERSION_HEADER?: string;
+  UPGRADE_MESSAGE?: string;
+  SERVER_NOTICE?: string;
 }
